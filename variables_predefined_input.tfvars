@@ -1,4 +1,4 @@
-resource_prefix = "sap"
+resource_prefix = "poc"
 
 dns_root_domain = "poc.cloud"
 
@@ -7,21 +7,3 @@ bastion_os_image = "sles-16-0"
 bastion_user = "bastionuser"
 
 bastion_ssh_port = 50222
-
-host_specification_plan = "xsmall_256gb"
-
-host_os_image = "sles-15-6-sap-ha"
-
-sap_hana_install_master_password = "NewPass$321"
-
-sap_hana_install_sid = "H01"
-
-sap_hana_install_instance_number = "90"
-
-sap_nwas_abap_ascs_instance_no = "01"
-
-sap_nwas_abap_pas_instance_no = "00"
-
-sap_s4hana_install_sid = "S01"
-
-sap_software_download_directory = "/software"
